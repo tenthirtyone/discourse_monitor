@@ -1,0 +1,8 @@
+node_modules/
+dist/
+screenshots/
+monitor.db
+monitor.db-shm
+monitor.db-wal
+config.json
+.fuse*
